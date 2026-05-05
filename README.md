@@ -1,6 +1,6 @@
 # Bit-reversal seperation logic in Iris
 
-This is my final project for CS 472 at UIC focusing in proving correctness of aspects suyrrounding the [bit-reversal](https://en.wikipedia.org/wiki/Bit-reversal_permutation) using separation logic in Iris. All works are in `bit-reversal.v` which is divided into 3 sections:
+This is my final project for CS 472 at UIC focusing in proving correctness of aspects surrounding the [bit-reversal](https://en.wikipedia.org/wiki/Bit-reversal_permutation) using separation logic in Iris. All works are in `bit-reversal.v` which is divided into 3 sections:
 
 ## Definitions 
 This sections mainly lays out the main definitions for the routines that will be proven throughout the project which are
